@@ -49,6 +49,10 @@
     }
 }
 
+.canva__description {
+    margin-top: 0;
+}
+
 .content {
     border-radius: var(--border-radius);
 }

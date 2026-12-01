@@ -6,6 +6,8 @@
     <title>Website Name</title>
     <meta name="description" content="Description placeholder">
     <link rel="stylesheet"  href="styles/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+    <script src="js/canvas.js"></script>
 </head>
 <body>
 <div class="page">
@@ -18,7 +20,14 @@
                 <h2 class="header"><a class="link upload__link" href="pages/upload.html">Create New Post</a></h2>
             </div>
             <div class="tile filters__tile">
-                <h2 class="header">Filters</h2>
+                <div class="tile">
+                    <h2 class="header">Filters</h2>
+                </div>
+                <div class="tile canva__tile">
+                    <h2 class="header">Habit Tracker</h2>
+                    <div id="canvas" class="tile"></div>
+                    <p class="canva__description">Click near the habit to mark it done <br> (press 'R' to reset)</p>
+                </div>
             </div>
         </div>
     </div>
