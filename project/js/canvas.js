@@ -72,8 +72,10 @@ function draft(p) {
     }
 
     p.mousePressed = function () {
-        let i = p.floor(p.map(p.mouseY, 0, p.height, 0, data.length));
-        countDone(i);
+        if (p.mouseX > 0 && p.mouseX < p.width && p.mouseY > 0 && p.mouseY < p.height) {
+            let i = p.floor(p.map(p.mouseY, 0, p.height, 0, data.length));
+            countDone(i);
+        }
     }
 
     p.keyPressed = function () {
