@@ -116,13 +116,6 @@ body {
 .tile {
     padding: 1rem;
     background-color: var(--color-white);
-    border-bottom: 1px solid var(--color-background);
-}
-
-@media(prefers-color-scheme: dark) {
-    .tile {
-        border-bottom: 1px solid var(--color-background-frames);
-    }
 }
 
 .header {
