@@ -49,7 +49,11 @@
     }
 }
 
-.canva__description {
+#canvas__description {
+    display: none;
+}
+
+.tracker__description {
     margin-top: 0;
 }
 
