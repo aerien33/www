@@ -9,9 +9,9 @@ const zeruj = document.querySelector('#zeruj');
 const info = document.querySelector('#info');
 
 function render() { // 2 widok
-    wartosc.innerHTML = `${stan.licznik}`
+    wartosc.textContent = `${stan.licznik}`
     wartosc.classList.toggle('max', stan.licznik === MAX);
-    info.innerHTML = `Krok: ${KROK}, maksimum: ${MAX}`
+    info.textContent = `Krok: ${KROK}, maksimum: ${MAX}`
 
     plus.disabled = stan.licznik === MAX;
     minus.disabled = stan.licznik === 0;
